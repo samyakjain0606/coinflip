@@ -356,7 +356,7 @@ const App: React.FC = () => {
 
             {/* Decorative Filler Panel */}
             {/* Decorative Filler Panel -> Now Legendary Streak */}
-            <div className="hidden lg:block bg-comic-blue border-4 border-black shadow-comic rounded-lg p-6 text-white text-center relative overflow-hidden group">
+            <div className="block bg-comic-blue border-4 border-black shadow-comic rounded-lg p-6 text-white text-center relative overflow-hidden group">
               <div className="absolute inset-0 bg-yellow-400 opacity-0 group-hover:opacity-10 transition-opacity"></div>
               <span className="font-bangers text-3xl block mb-2 text-yellow-300 drop-shadow-md">LEGENDARY STREAK</span>
 
